@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica,Arial,sans-serif;
+}
+.navbar{
+    background-color: black;
+    color: white;
+    width: 90%;
+    height: 80px;
+    margin: 20px auto;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.table-1{
+    border:none;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.table-2{
+    margin-top: 30px;
+    margin-left: 198px;
+    width: 500px;
+}
+small{
+    float: left;
+}
+span{
+    font-size: 25px;
+    font-weight: 300;
+}
